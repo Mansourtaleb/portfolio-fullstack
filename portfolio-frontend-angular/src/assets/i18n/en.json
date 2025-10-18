@@ -1,0 +1,10 @@
+{
+  "home": {
+    "hero": {
+      "title": "Hi, I'm Mohamed Mansour Taleb",
+      "subtitle": "Full-Stack Developer (Spring Boot / Angular). I build fast and elegant web apps.",
+      "ctaProjects": "View my projects",
+      "ctaCV": "Download my CV"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "home": {
+    "hero": {
+      "title": "Bonjour, je suis Mohamed Mansour Taleb",
+      "subtitle": "Développeur Full-Stack (Spring Boot / Angular). Je conçois des applis performantes et élégantes.",
+      "ctaProjects": "Voir mes projets",
+      "ctaCV": "Télécharger mon CV"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<section class="py-16">
+  <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">
+    {{ 'home.hero.title' | translate }}
+  </h1>
+  <p class="text-lg opacity-80 mb-6">
+    {{ 'home.hero.subtitle' | translate }}
+  </p>
+
+  <div class="flex gap-3">
+    <a routerLink="/projects" class="px-4 py-2 rounded bg-black text-white dark:bg-white dark:text-black">
+      {{ 'home.hero.ctaProjects' | translate }}
+    </a>
+    <a [href]="profile?.links?.cvUrl || '#'" class="px-4 py-2 rounded border">
+      {{ 'home.hero.ctaCV' | translate }}
+    </a>
+  </div>
+
+  <div class="mt-10 text-sm opacity-70" *ngIf="profile">
+    <div>{{ profile.name }} — {{ profile.role }}</div>
+    <div>{{ t.currentLang==='fr' ? profile.summary.fr : profile.summary.en }}</div>
+  </div>
+</section>

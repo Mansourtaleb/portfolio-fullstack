@@ -1,0 +1,34 @@
+<header class="sticky top-0 z-40 backdrop-blur bg-white/70 dark:bg-black/40 border-b border-black/10 dark:border-white/10">
+  <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
+    <a routerLink="/" class="font-bold tracking-tight">MMT</a>
+    <nav class="flex items-center gap-4 text-sm">
+      <a routerLink="/projects" routerLinkActive="font-semibold">Projects</a>
+      <a routerLink="/resume" routerLinkActive="font-semibold">Resume</a>
+      <a routerLink="/contact" routerLinkActive="font-semibold">Contact</a>
+
+      <button class="px-2 py-1 rounded border" (click)="theme.toggle()">
+        {{ theme.current() === 'dark' ? '☀️' : '🌙' }}
+      </button>
+
+      <div class="flex gap-1">
+        <button class="px-2 py-1 rounded border" [class.font-semibold]="lang.current()==='fr'" (click)="setLang('fr')">FR</button>
+        <button class="px-2 py-1 rounded border" [class.font-semibold]="lang.current()==='en'" (click)="setLang('en')">EN</button>
+      </div>
+
+      <button class="px-2 py-1 rounded border" (click)="recruiter.toggle()">🎯 Recruiter</button>
+    </nav>
+  </div>
+</header>
+
+<div *ngIf="(recruiter$|async)" class="bg-amber-100 dark:bg-amber-900/40 text-amber-900 dark:text-amber-100 text-center py-2 text-sm">
+  Recruiter mode: compact view enabled
+</div>
+
+<main class="max-w-6xl mx-auto px-4 py-8">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="border-t border-black/10 dark:border-white/10 py-6 text-center text-xs opacity-75">
+  Built with ❤️ Spring Boot + Angular — © {{ year }} MMT
+</footer>
+
